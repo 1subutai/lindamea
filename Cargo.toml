@@ -1,0 +1,10 @@
+[package]
+name = "lindamea"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+memchr = "2.8.4"
+memmap2 = "0.9.12"
