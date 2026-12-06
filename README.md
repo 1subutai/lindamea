@@ -15,6 +15,16 @@ A fast, memory-safe Linux RAM dump parser written in Rust. It reads raw and LiME
 - [ ] Open network sockets
 - [ ] Virtual-to-physical translation (x86_64 page tables)
 
+## Install
+
+Download `lindamea.exe` from the Releases page, or build from source:
+
+```
+cargo install --git https://github.com/1subutai/lindamea
+```
+
+Requires a stable Rust toolchain.
+
 ## Usage
 
 ```
